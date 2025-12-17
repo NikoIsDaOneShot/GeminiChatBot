@@ -31,11 +31,11 @@ local API_KEY = ""
 
 local MODEL_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent"
 
-local MAX_MEMORY_LENGTH = 6 
-local API_TIMEOUT_SECONDS = 30 
+local MAX_MEMORY_LENGTH = 1
+local API_TIMEOUT_SECONDS = 0
 
 local PLAYER_COOLDOWN = 3.0 
-local DEFAULT_API_COOLDOWN = 12.0 
+local DEFAULT_API_COOLDOWN = 5.00
 
 local SPAM_THRESHOLD = 10
 local SPAM_TIME_WINDOW = 4
@@ -76,7 +76,6 @@ local Languages = {
 		systemReady = "System Ready",
 		online = "Online",
 		invalidKey = "Invalid API Key",
-		serversBusy = "Rate Limited (Wait)",
 		respawnDetected = "Respawn Detected",
 		reconnected = "Reconnected",
 		thinking = "Thinking...",
@@ -118,7 +117,6 @@ local Languages = {
 		systemReady = "Система готова",
 		online = "Онлайн",
 		invalidKey = "Неверный API ключ",
-		serversBusy = "Сервера заняты (Подождите)",
 		respawnDetected = "Обнаружено возрождение",
 		reconnected = "Переподключено",
 		thinking = "Думаю...",
@@ -160,7 +158,6 @@ local Languages = {
 		systemReady = "Sistema pronto",
 		online = "Online",
 		invalidKey = "Chave API inválida",
-		serversBusy = "Servidores ocupados (Aguarde)",
 		respawnDetected = "Respawn detectado",
 		reconnected = "Reconectado",
 		thinking = "Pensando...",
@@ -202,7 +199,6 @@ local Languages = {
 		systemReady = "Sistema listo",
 		online = "En línea",
 		invalidKey = "Clave API inválida",
-		serversBusy = "Servidores ocupados (Espere)",
 		respawnDetected = "Respawn detectado",
 		reconnected = "Reconectado",
 		thinking = "Pensando...",
@@ -1140,3 +1136,4 @@ task.spawn(function()
 		end
 	end
 end)
+
